@@ -1,0 +1,12 @@
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\bin\Debug\net8.0\StudentTaskManager.Domain.deps.json
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\bin\Debug\net8.0\StudentTaskManager.Domain.dll
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\bin\Debug\net8.0\StudentTaskManager.Domain.pdb
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\StudentTaskManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\StudentTaskManager.Domain.AssemblyInfoInputs.cache
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\StudentTaskManager.Domain.AssemblyInfo.cs
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\StudentTaskManager.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\StudentTaskManager.Domain.sourcelink.json
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\StudentTaskManager.Domain.dll
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\refint\StudentTaskManager.Domain.dll
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\StudentTaskManager.Domain.pdb
+C:\Users\Amaan Sheikh\Desktop\ai-assisted\src\StudentTaskManager.Domain\obj\Debug\net8.0\ref\StudentTaskManager.Domain.dll
